@@ -15,12 +15,14 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -180,6 +182,7 @@
 | [0189-rotate-array](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -199,6 +202,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0672-bulb-switcher-ii](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Linked List

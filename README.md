@@ -253,6 +253,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0162-find-peak-element](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -296,6 +297,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0162-find-peak-element](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/raghavagarwal0/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
